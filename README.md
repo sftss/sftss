@@ -26,15 +26,18 @@ I'm always eager to learn new technologies and take on new data projects.
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sftss&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top languages" /><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=sftss&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" /><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sftss&theme=blue_navy&hide_border=true" alt="GitHub streak" />
+  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sftss&theme=github_dark&title_color=82aaff&text_color=82aaff&icon_color=82aaff&chart_color=82aaff&bg_color=000000&border_color=00000000" alt="Contributions" /><br/>
+  <img src="https://streak-stats.demolab.com/?user=sftss&theme=blue_navy&hide_border=true" alt="GitHub streak" /><br/>
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sftss&theme=github_dark&title_color=82aaff&text_color=82aaff&bg_color=000000&border_color=00000000" alt="Top languages by repo" />
 </p>
 
 
 # 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sefertasdemir/) [![Portfolio](https://img.shields.io/badge/portfolio-%23121011.svg?style=for-the-badge&logo=githubpages&logoColor=white)](https://sftss.github.io/) [![Resume (EN)](https://img.shields.io/badge/Resume-EN-%23B22222.svg?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://sftss.github.io/assets/EN%20Sefer%20Tasdemir%20CV.pdf) [![CV (FR)](https://img.shields.io/badge/CV-FR-%23003399.svg?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://sftss.github.io/assets/FR%20Sefer%20Tasdemir%20CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sefertasdemir/)
+[![Portfolio](https://img.shields.io/badge/portfolio-%23121011.svg?style=for-the-badge&logo=githubpages&logoColor=white)](https://sftss.github.io/)
+[![Resume (EN)](https://img.shields.io/badge/Resume-EN-%23B22222.svg?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://sftss.github.io/assets/EN%20Sefer%20Tasdemir%20CV.pdf)
+[![CV (FR)](https://img.shields.io/badge/CV-FR-%23003399.svg?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://sftss.github.io/assets/FR%20Sefer%20Tasdemir%20CV.pdf)
 
 
 ---
