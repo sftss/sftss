@@ -28,7 +28,7 @@ I'm always eager to learn new technologies and take on new data projects.
 <p align="center">
   <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sftss&theme=github_dark&title_color=82aaff&text_color=82aaff&icon_color=82aaff&chart_color=82aaff&bg_color=000000&border_color=00000000" alt="Contributions" /><br/>
   <img src="https://streak-stats.demolab.com/?user=sftss&theme=blue_navy&hide_border=true" alt="GitHub streak" /><br/>
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sftss&theme=github_dark&title_color=82aaff&text_color=82aaff&bg_color=000000&border_color=00000000" alt="Top languages by repo" />
+  <img width="340" src="./assets/top-langs.svg" alt="Top languages by repo" />
 </p>
 
 
